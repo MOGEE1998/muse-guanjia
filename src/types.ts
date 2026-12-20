@@ -960,22 +960,6 @@ export interface WebDavPushResult {
   sizeBytes: number;
 }
 
-export interface CommunityQrInfo {
-  title: string;
-  subtitle: string;
-  qrDataUrl: string | null;
-  wechatQrDataUrl: string | null;
-  qr2DataUrl?: string | null;
-  wechatQr2DataUrl?: string | null;
-  wechatId: string;
-  qqGroup2?: string;
-  telegramUrl: string;
-  groupTip: string;
-  githubUrl: string;
-  updatedAt: string | null;
-  source: string;
-}
-
 export interface DiagnosticPreview {
   reportServerConfigured: boolean;
   platform: string;

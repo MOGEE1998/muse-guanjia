@@ -9753,20 +9753,6 @@ body,
   text-overflow: ellipsis;
 }
 
-.community-modal-card {
-  text-align: center;
-  align-items: center;
-  max-width: 540px;
-}
-
-.community-qr-stage {
-  margin: 6px 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-}
-
 .community-qr-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -9791,20 +9777,6 @@ body,
   border-radius: 10px;
   background: #ffffff;
   border: 1px solid var(--border);
-}
-
-.community-qr-img {
-  width: 150px;
-  height: 150px;
-  object-fit: contain;
-  display: block;
-}
-
-@media (max-width: 480px) {
-  .community-qr-img {
-    width: 128px;
-    height: 128px;
-  }
 }
 
 .sponsor-modal-card {
@@ -9836,21 +9808,6 @@ body,
   }
 }
 
-.community-qr-placeholder {
-  width: 216px;
-  height: 160px;
-  border-radius: 10px;
-  border: 1px dashed var(--border-strong);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 12px;
-  font-size: 12px;
-  color: var(--text-sub);
-}
-
 .community-tip-box {
   font-size: 12px;
   line-height: 1.5;
@@ -9860,15 +9817,6 @@ body,
   border-radius: 8px;
   padding: 8px 12px;
   width: 100%;
-}
-
-.community-wechat-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  font-size: 12.5px;
 }
 
 .wx-desktop .group-composer,
