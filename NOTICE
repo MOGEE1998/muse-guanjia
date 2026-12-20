@@ -1,0 +1,6 @@
+Muse管家 (Muse Manager) Next
+Based on Diehao / multi-agent-account-manager (https://github.com/ldjx7/multi-agent-account-manager),
+Copyright the Diehao contributors, licensed under the Apache License, Version 2.0.
+See LICENSE for the full license text. Modifications: rebranding to Muse管家,
+project board with acceptance gate, role templates, quota-aware dispatch,
+local agent bridge, delivery confirmation, and legacy Muse管家 data migration.
